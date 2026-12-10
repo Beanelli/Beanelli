@@ -8,4 +8,4 @@
  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center"><img width="350" height="350" alt="Untitled1000_20261014200006" src="https://github.com/user-attachments/assets/15572fdb-c179-4b41-9bf2-4c04223840c5" /> ⠀⠀⠀⠀
    
  
-  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">$\color{E86161}\normalsize{\texttt{" lol "}}$ <br>
+  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">$\color{E86161}\normalsize{\texttt{" pretty sure you do that sh*t on purpose! "}}$ <br>
