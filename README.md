@@ -3,7 +3,7 @@
 
 
 <p align="center"><a href="https://hits.sh/github.com/Beanelli/Beanelli/blob/main/README.md/"><img alt="Hits" src="https://hits.sh/github.com/Beanelli/Beanelli/blob/main/README.md.svg?style=flat-square&label=.&color=A8FE8F&labelColor=A8FE8F"/></a> ♡
-  <a href="https://hits.sh/github.com/Beanelli/Beanelli/blob/main/README.md/"><img alt="Hits" src="https://hits.sh/github.com/Beanelli/Beanelli/blob/main/README.md.svg?style=flat-square&label=%E0%AB%AE%20%E2%80%A4%20%E2%80%A4%20%E0%BE%80%E0%BD%B2%E1%83%90.&extraCount=2169&color=ffffff&labelColor=fcfcfc"/></a>
+  <a href="https://hits.sh/github.com/Beanelli/Beanelli/blob/main/README.md/"><img alt="Hits" src="https://hits.sh/github.com/Beanelli/Beanelli/blob/main/README.md.svg?style=flat-square&label=%E0%AB%AE%20%E2%80%A4%20%E2%80%A4%20%E0%BE%80%E0%BD%B2%E1%83%90.&extraCount=2169&color=5E373F&labelColor=5E373F"/></a>
   
 <p align="center"><a href="https://beans.atabook.org">新book‎‎‎‎ ‎ </p>ㅤㅤㅤ⠀⠀
   ⠀⠀⠀⠀⠀
