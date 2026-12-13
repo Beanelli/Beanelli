@@ -10,4 +10,4 @@
  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center"><img height="400" alt="Untitled1000_20261014200006" src="https://github.com/user-attachments/assets/3cd6888d-e17b-4ca6-9e5c-f21125184efe" /> ⠀⠀⠀⠀
    
  
-  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">$\color{A8FE8F}\normalsize{\texttt{" but you feel a little tongue tied  "}}$ <br>
+  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">$\color{A8FE8F}\normalsize{\texttt{" don’t think of her, go get some exercise  "}}$ <br>
