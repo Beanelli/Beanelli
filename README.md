@@ -11,4 +11,4 @@
    
  
   ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">$\color{A8FE8F}\normalsize{\texttt{" don’t think of her, go get some exercise  "}}$ <br>
->whatever user dmutt7 says is a FREAKING LIE, ITS ALL PROJECTING!!!
+>I LOVE YOU DEE BUTT WHO POSSESSED YOU TO SAY THAT. GET OUTTTTT😡😡😡😡
